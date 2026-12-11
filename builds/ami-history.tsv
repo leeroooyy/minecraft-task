@@ -1,0 +1,8 @@
+2026-12-11 18:18	build #3	alma	ami-04ced779152c72531	minecraft=26.4 java=jdk-25.0.5.1+2
+2026-12-11 18:18	build #3	debian	ami-01a07c5ba5558901a	minecraft=26.4 java=jdk-25.0.5.1+2
+2026-12-11 18:18	build #3	fedora	ami-08739dbc006651ed1	minecraft=26.4 java=jdk-25.0.5.1+2
+2026-12-11 18:18	build #3	rhel	ami-00d927a38de9524b4	minecraft=26.4 java=jdk-25.0.5.1+2
+2026-12-11 18:18	build #3	rocky	ami-0616ef7e72a2171bc	minecraft=26.4 java=jdk-25.0.5.1+2
+2026-12-11 18:18	build #3	suse	ami-0424ee86402993dc3	minecraft=26.4 java=jdk-25.0.5.1+2
+2026-12-11 18:18	build #3	ubuntu	ami-03937b20688685e58	minecraft=26.4 java=jdk-25.0.5.1+2
+2026-12-11 18:18	build #3	windows	ami-067980637316b14bd	minecraft=26.4 java=jdk-25.0.5.1+2
